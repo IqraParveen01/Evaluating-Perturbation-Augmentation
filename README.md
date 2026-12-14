@@ -13,7 +13,7 @@ The analysis includes repeated stratified cross-validation, model comparisons, p
 
 # Results
 
-Generated tables and figures are saved in the 'evaluating_perturbation_augmentation_results_file' Zip File. The analysis includes predictive performance, calibration, perturbation evaluation, statistical comparisons and SHAP outputs.
+Generated tables and figures are saved in the 'evaluating_perturbation_augmentation_results_file' Zip File and also is avaliable in Results directory. The analysis includes predictive performance, calibration, perturbation evaluation, statistical comparisons and SHAP outputs.
 
 # Reproducibility
 
