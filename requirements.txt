@@ -1,0 +1,9 @@
+# Requirments
+
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+xgboost
+ipython
