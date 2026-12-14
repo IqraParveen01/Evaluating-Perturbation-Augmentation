@@ -1,0 +1,31 @@
+Dataset,Comparison,Metric,MeanDifference,CI_Lower,CI_Upper,BootstrapP,Interpretation,HolmAdjustedP
+Cleveland,Full framework minus Unweighted baseline,Accuracy,-0.0036303630363036326,-0.02310231023102305,0.01320132013201325,0.8285857071464268,CI includes zero; no clear difference,1.0
+Cleveland,Full framework minus Unweighted baseline,F2,0.003864727536641493,-0.022602180602730358,0.030074460648333558,0.8135932033983009,CI includes zero; no clear difference,1.0
+Cleveland,Full framework minus Unweighted baseline,ROC_AUC,0.0011227299340153406,-0.00662552060508124,0.008629529820922525,0.7966016991504248,CI includes zero; no clear difference,1.0
+Cleveland,Full framework minus Unweighted baseline,BrierScore,0.0005124769714290043,-0.00455602252991271,0.005334472613963635,0.8335832083958021,CI includes zero; no clear difference,1.0
+Cleveland,Full framework minus Unweighted baseline,ECE,0.0072944573422402716,-0.028896653846414693,0.04053772952735207,0.6476761619190404,CI includes zero; no clear difference,1.0
+Cleveland,Noise-trained XGBoost minus Unweighted baseline,Accuracy,-0.0032821782178217834,-0.01650165016501659,0.00990099009900991,0.8195902048975512,CI includes zero; no clear difference,1.0
+Cleveland,Noise-trained XGBoost minus Unweighted baseline,F2,0.0041173425373411746,-0.01630253829740163,0.02610809827152412,0.7556221889055472,CI includes zero; no clear difference,1.0
+Cleveland,Noise-trained XGBoost minus Unweighted baseline,ROC_AUC,-0.0004366844402138324,-0.00658251950152372,0.005805726417258897,0.895552223888056,CI includes zero; no clear difference,1.0
+Cleveland,Noise-trained XGBoost minus Unweighted baseline,BrierScore,-0.00011363846487354629,-0.003656191232550409,0.0035778177619509607,0.9335332333833083,CI includes zero; no clear difference,1.0
+Cleveland,Noise-trained XGBoost minus Unweighted baseline,ECE,-0.0034808852039286,-0.03347631445357794,0.02402303709150228,0.816591704147926,CI includes zero; no clear difference,1.0
+HeartFailure,Full framework minus Unweighted baseline,Accuracy,-0.003667224080267563,-0.03678929765886296,0.02683946488294278,0.9235382308845578,CI includes zero; no clear difference,1.0
+HeartFailure,Full framework minus Unweighted baseline,F2,-0.11947175789387299,-0.18825896747981047,-0.056149480692163606,0.0009995002498750624,CI excludes zero,0.001999000499750125
+HeartFailure,Full framework minus Unweighted baseline,ROC_AUC,-0.0014340441316334656,-0.014758581895341127,0.011783136470722513,0.847576211894053,CI includes zero; no clear difference,0.847576211894053
+HeartFailure,Full framework minus Unweighted baseline,BrierScore,0.00011831502850739106,-0.007090358192547219,0.007272735936577144,0.9765117441279361,CI includes zero; no clear difference,0.9765117441279361
+HeartFailure,Full framework minus Unweighted baseline,ECE,0.00877194344605433,-0.04076236739084609,0.052772724147614275,0.6986506746626686,CI includes zero; no clear difference,1.0
+HeartFailure,Noise-trained XGBoost minus Unweighted baseline,Accuracy,-0.006707357859531779,-0.030100334448160626,0.01672240802675584,0.6656671664167916,CI includes zero; no clear difference,1.0
+HeartFailure,Noise-trained XGBoost minus Unweighted baseline,F2,-0.010165913599026787,-0.06212070815865814,0.037040366414317454,0.719640179910045,CI includes zero; no clear difference,0.719640179910045
+HeartFailure,Noise-trained XGBoost minus Unweighted baseline,ROC_AUC,0.010583387509314895,-0.0012567126885814183,0.022703237594878432,0.07496251874062969,CI includes zero; no clear difference,0.14992503748125938
+HeartFailure,Noise-trained XGBoost minus Unweighted baseline,BrierScore,-0.003219538409884604,-0.008394678765205991,0.0021561923897781125,0.2048975512243878,CI includes zero; no clear difference,0.4097951024487756
+HeartFailure,Noise-trained XGBoost minus Unweighted baseline,ECE,0.006952736628826949,-0.03270784941679841,0.047623165948596786,0.7296351824087957,CI includes zero; no clear difference,1.0
+HeartFailure_WithTime_Sensitivity,Full framework minus Unweighted baseline,Accuracy,-0.006968227424749159,-0.026755852842809347,0.010033444816053505,0.5877061469265368,CI includes zero; no clear difference,1.0
+HeartFailure_WithTime_Sensitivity,Full framework minus Unweighted baseline,F2,-0.010089026342677951,-0.048924402802804814,0.028392886114604287,0.6306846576711644,CI includes zero; no clear difference,1.0
+HeartFailure_WithTime_Sensitivity,Full framework minus Unweighted baseline,ROC_AUC,-0.0023783355492379673,-0.01116560149335491,0.006488554118019153,0.6086956521739131,CI includes zero; no clear difference,1.0
+HeartFailure_WithTime_Sensitivity,Full framework minus Unweighted baseline,BrierScore,0.00037660597670215347,-0.004335547409088327,0.004910145707348601,0.8585707146426786,CI includes zero; no clear difference,1.0
+HeartFailure_WithTime_Sensitivity,Full framework minus Unweighted baseline,ECE,0.011861452746548472,-0.022174880763961118,0.042817467661699006,0.46776611694152925,CI includes zero; no clear difference,0.9355322338830585
+HeartFailure_WithTime_Sensitivity,Noise-trained XGBoost minus Unweighted baseline,Accuracy,0.003386287625418058,-0.013377926421404673,0.02006688963210701,0.816591704147926,CI includes zero; no clear difference,1.0
+HeartFailure_WithTime_Sensitivity,Noise-trained XGBoost minus Unweighted baseline,F2,0.009204601191589291,-0.029291859510902966,0.047339801496315066,0.6856571714142928,CI includes zero; no clear difference,1.0
+HeartFailure_WithTime_Sensitivity,Noise-trained XGBoost minus Unweighted baseline,ROC_AUC,0.0011337710129943764,-0.0058497536945812945,0.008140703517587892,0.7336331834082959,CI includes zero; no clear difference,1.0
+HeartFailure_WithTime_Sensitivity,Noise-trained XGBoost minus Unweighted baseline,BrierScore,-0.0003402091061620552,-0.00441709553329915,0.004100208786220038,0.862568715642179,CI includes zero; no clear difference,1.0
+HeartFailure_WithTime_Sensitivity,Noise-trained XGBoost minus Unweighted baseline,ECE,0.0012408101247318878,-0.023636070487230012,0.026715266868520916,0.9025487256371814,CI includes zero; no clear difference,0.9355322338830585
