@@ -10,3 +10,11 @@ The experiments use two publicly available tabular clinical datasets:
 - Heart Failure Clinical Records dataset.
 
 The analysis includes repeated stratified cross-validation, model comparisons, probability calibration, perturbation experiments, performance evaluation, statistical comparisons and SHAP-based feature analysis.
+
+# Results
+
+Generated tables and figures are saved in the 'evaluating_perturbation_augmentation_results_file' Zip File. The analysis includes predictive performance, calibration, perturbation evaluation, statistical comparisons and SHAP outputs.
+
+# Reproducibility
+
+The analysis settings, dataset preparation requirements and package dependencies are documented in this repository. Results may vary with software versions and execution environments.
